@@ -1,0 +1,123 @@
+{
+ "_about": "Every file setup downloads for the voice (the CPU set), pinned: a commit in each URL and the SHA-256 of what was checked in the quarantine (research/quarantine/). setup_voice.py's download stage refuses a file whose hash differs. Parakeet comes from its sherpa-onnx author's Hugging Face copy at the 2025-08-16 commit: the release archive on GitHub now holds a newer encoder build that hasn't been through the quarantine.",
+ "files": [
+  {
+   "dest": "kokoro/kokoro-v1_0.pth",
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth",
+   "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+   "size": 327212226
+  },
+  {
+   "dest": "kokoro/config.json",
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/config.json",
+   "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f"
+  },
+  {
+   "dest": "kokoro/af_heart.bin",
+   "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/af_heart.bin",
+   "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+   "size": 522240
+  },
+  {
+   "dest": "kokoro/code/model.py",
+   "url": "https://raw.githubusercontent.com/hexgrad/kokoro/dfb907a02bba8152ca444717ca5d78747ccb4bec/kokoro/model.py",
+   "sha256": "301c55350a068c4ed3b4cbd1209d2afb848bebca72db5657405e47e9dfb604db"
+  },
+  {
+   "dest": "kokoro/code/modules.py",
+   "url": "https://raw.githubusercontent.com/hexgrad/kokoro/dfb907a02bba8152ca444717ca5d78747ccb4bec/kokoro/modules.py",
+   "sha256": "6e14dadc706efc9a8d90e8b4919d45d57342555b242c642cd26f26c65eedc085"
+  },
+  {
+   "dest": "kokoro/code/istftnet.py",
+   "url": "https://raw.githubusercontent.com/hexgrad/kokoro/dfb907a02bba8152ca444717ca5d78747ccb4bec/kokoro/istftnet.py",
+   "sha256": "66515cb3369d1c0bbb2015ad7293d019fb1f80fefcb2d56e70e73b6b146af11c"
+  },
+  {
+   "dest": "kokoro/code/custom_stft.py",
+   "url": "https://raw.githubusercontent.com/hexgrad/kokoro/dfb907a02bba8152ca444717ca5d78747ccb4bec/kokoro/custom_stft.py",
+   "sha256": "94fed3f9ac22bba31135bf8c4ea795762c7ab3ff44f1984d11e7babf27462d69"
+  },
+  {
+   "dest": "kokoro/code/LICENSE",
+   "url": "https://raw.githubusercontent.com/hexgrad/kokoro/dfb907a02bba8152ca444717ca5d78747ccb4bec/LICENSE",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "dest": "knnvc/WavLM-Large.pt",
+   "url": "https://github.com/bshall/knn-vc/releases/download/v0.1/WavLM-Large.pt",
+   "sha256": "6fb4b3c3e6aa567f0a997b30855859cb81528ee8078802af439f7b2da0bf100f",
+   "size": 1261965425
+  },
+  {
+   "dest": "knnvc/prematch_g_02500000.pt",
+   "url": "https://github.com/bshall/knn-vc/releases/download/v0.1/prematch_g_02500000.pt",
+   "sha256": "f924c7632c6eaf99004386d62293e124419e33582573552a6ae976eb88ed2dd5",
+   "size": 66214643
+  },
+  {
+   "dest": "knnvc/code/hifigan/config_v1_wavlm.json",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/hifigan/config_v1_wavlm.json",
+   "sha256": "73e9102dc6f6fd43d0d84d42a77a64cc1a07f4dec5a6961e214b53f4f186bc59"
+  },
+  {
+   "dest": "knnvc/code/hifigan/models.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/hifigan/models.py",
+   "sha256": "dadd482eb81f18e7fb1abe28df16f6f61f49e1e6852b3efabd2ace0c4341ee2a"
+  },
+  {
+   "dest": "knnvc/code/hifigan/utils.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/hifigan/utils.py",
+   "sha256": "4f4fcfb17da1cc186d1d303ac402d461ab4e6a72159ce6d0b1a2964e162fe709"
+  },
+  {
+   "dest": "knnvc/code/knnvc_utils.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/knnvc_utils.py",
+   "sha256": "90ec0b5e514aeaf105da81e68ecdaa55512d1fed3e6b63cddab1e6856ef19b0f"
+  },
+  {
+   "dest": "knnvc/code/LICENSE",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/LICENSE",
+   "sha256": "795bc8d2dd4840670844a999226530e3890c688aa3fe4ede7d291682ff2ff318"
+  },
+  {
+   "dest": "knnvc/code/matcher.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/matcher.py",
+   "sha256": "97e5141e42e25777dd8952c82c41c7192987f1811a774ed9b9427822e625fc98"
+  },
+  {
+   "dest": "knnvc/code/wavlm/modules.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/wavlm/modules.py",
+   "sha256": "7a06a14a7dc95c5f65cd6b09ed126013821512489dcfec2e58bd8b544ce46656"
+  },
+  {
+   "dest": "knnvc/code/wavlm/WavLM.py",
+   "url": "https://raw.githubusercontent.com/bshall/knn-vc/c616845c4e309e24d5927f15adbdf277a3d65358/wavlm/WavLM.py",
+   "sha256": "de2b981038102edafd88f0aa80bf1d9d0ecab8a8da83aff60f3139a58512dcf2"
+  },
+  {
+   "dest": "parakeet/encoder.int8.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/resolve/1ab9323565ddb038682214b292f588070a538ce2/encoder.int8.onnx",
+   "sha256": "a32b12d17bbbc309d0686fbbcc2987b5e9b8333a7da83fa6b089f0a2acd651ab",
+   "size": 652184296
+  },
+  {
+   "dest": "parakeet/decoder.int8.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/resolve/1ab9323565ddb038682214b292f588070a538ce2/decoder.int8.onnx",
+   "sha256": "b6bb64963457237b900e496ee9994b59294526439fbcc1fecf705b31a15c6b4e",
+   "size": 7257753
+  },
+  {
+   "dest": "parakeet/joiner.int8.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/resolve/1ab9323565ddb038682214b292f588070a538ce2/joiner.int8.onnx",
+   "sha256": "7946164367946e7f9f29a122407c3252b680dbae9a51343eb2488d057c3c43d2",
+   "size": 1739080
+  },
+  {
+   "dest": "parakeet/tokens.txt",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/resolve/1ab9323565ddb038682214b292f588070a538ce2/tokens.txt",
+   "sha256": "ec182b70dd42113aff6c5372c75cac58c952443eb22322f57bbd7f53977d497d"
+  }
+ ],
+ "archives": []
+}

@@ -1,0 +1,50 @@
+# Private material: Valve's audio and dialogue, the song, YouTube captions, the user's own
+# voice clips and other people's videos. None of it may ever be committed or published.
+/corpus/
+/accuracychecking/
+
+# Any audio, anywhere in the tree. tools/leak_check.py also sniffs file contents, so a renamed
+# audio file is still caught.
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.m4a
+*.aac
+*.aif
+*.aiff
+*.wma
+*.webm
+
+# Valve game files and caption text.
+*.vpk
+*.vcd
+closecaption_*
+subtitles_*
+
+# Built voices, models and caches. The voice builder writes outside the repo
+# (~/.local/share/clawed-voice/), but a stray copy must not get in either.
+*.onnx
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+
+# Pictures rendered from the private audio (spectrograms).
+/research/data/**/*.png
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# laid by Claude Code when it loads the mod
+mod/clawed-voice/.claude-plugin/types/
+
+# Hypothesis keeps the examples it found in a local database
+.hypothesis/

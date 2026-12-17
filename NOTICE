@@ -1,0 +1,32 @@
+The Real Voice of the Clawed One
+
+The code in this repository is under the BSD Zero Clause License (LICENSE), with these exceptions:
+
+- research/scripts/kokoro_torch.py: Apache License 2.0 (LICENSES/Apache-2.0.txt). Its synthesize()
+  is adapted from KModel.forward_with_tokens in Kokoro's model.py, https://github.com/hexgrad/kokoro
+  at commit dfb907a02bba8152ca444717ca5d78747ccb4bec; its docstring says what changed. Kokoro ships
+  no NOTICE file.
+- src/clawed_voice/data/cmudict/: the CMU Pronouncing Dictionary, Copyright (C) 1993-2015 Carnegie
+  Mellon University, under the BSD-style license in that folder's LICENSE.
+
+The icon, mod/clawed-voice/.claude-plugin/icon.png, is Copyright (c) 2026 Asterkazika LLC. All
+Rights Reserved. It is not covered by the BSD Zero Clause License. It stays in the repository so the
+plugin installs the way it ships; using it for anything else needs permission, and a fork or a
+build of your own should use an icon of its own.
+
+Not in this repository. Setup downloads these on your machine from their publishers, each under
+its own license:
+
+- Kokoro-82M, its voice and its code (hexgrad): Apache License 2.0
+- kNN-VC's code and its prematched HiFi-GAN (MediaLab, Stellenbosch University): MIT
+- WavLM-Large (Microsoft): MIT
+- Parakeet TDT 0.6B v2 (NVIDIA), as converted for sherpa-onnx: CC BY 4.0
+- sherpa-onnx: Apache License 2.0
+- PyTorch: BSD-3-Clause and the licenses of its bundled parts
+- For an NVIDIA card: NVIDIA's CUDA libraries under NVIDIA's own license, and triton (MIT)
+- For an AMD card: AMD's ROCm packages, under the licenses they carry
+- numpy, safetensors, vpk, pyworld (with WORLD's modified BSD license) and setuptools
+- The "Am I?" vocal files, a release asset of this repository, credited in the README
+
+Portal 2 and GLaDOS belong to Valve. Setup reads GLaDOS's lines from your own copy of the game;
+none of them are in this repository.

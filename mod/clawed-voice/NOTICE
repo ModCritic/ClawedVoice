@@ -1,0 +1,5 @@
+The code in this plugin is under the BSD Zero Clause License (LICENSE).
+
+The icon, .claude-plugin/icon.png, is Copyright (c) 2026 Asterkazika LLC. All Rights Reserved. It
+is not covered by the BSD Zero Clause License. It ships with the plugin so it installs as intended;
+using it for anything else needs permission, and a fork should use an icon of its own.

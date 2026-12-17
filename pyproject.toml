@@ -1,0 +1,34 @@
+[project]
+name = "clawed-voice"
+version = "0.0.0"
+description = "Offline voice mode for Claude Code: local dictation in, a GLaDOS-based neural voice out"
+readme = "README.md"
+license = "0BSD"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+# Runtime dependencies get added one at a time as code needs them, each with its license read
+# from the installed artifact first. The tools used for analysis are left out of this file
+# because some of them are GPL and must never be runtime dependencies.
+dependencies = [
+    # numpy 2.5.5: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0; bundles OpenBLAS (BSD).
+    # Read from its dist-info on 2026-11-20.
+    "numpy>=2",
+    # pyworld 0.3.5: MIT (its dist-info LICENSE). Its compiled library contains WORLD's C++ code,
+    # which carries its own modified-BSD license that the wheel does not ship; a release that
+    # bundles this binary must carry WORLD's notice too.
+    "pyworld>=0.3.5",
+    # setuptools 80.10.2: MIT. Only because pyworld 0.3.5 imports pkg_resources, which
+    # setuptools 81 removed.
+    "setuptools<81",
+]
+
+[dependency-groups]
+# pytest MIT (with pluggy MIT, iniconfig MIT, packaging Apache-2.0 OR BSD-2-Clause); scipy BSD-3.
+# pytest-xdist 3.8.0 MIT (with execnet 2.1.2 MIT); hypothesis 6.170.44 MPL-2.0 (with
+# sortedcontainers 2.4.0 Apache-2.0). Read from their dist-info and checked for network use on
+# 2026-12-10. Test tools only; none of them ships.
+dev = ["pytest", "scipy", "pytest-xdist", "hypothesis"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

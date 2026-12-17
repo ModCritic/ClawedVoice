@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "clawed-voice",
+  "description": "An offline voice mode for Claude Code: local dictation in, and Claude speaking in a voice built from your own copy of Portal 2.",
+  "owner": { "name": "ModCritic" },
+  "plugins": [
+    {
+      "name": "clawed-voice",
+      "source": "./mod/clawed-voice",
+      "description": "The Voice pane, the talk and voice buttons, and a skill that sets up the voice on your machine."
+    }
+  ]
+}

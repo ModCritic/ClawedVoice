@@ -1,0 +1,29 @@
+{
+ "_about": "The neural voice, picked by ear on 2026-11-29. The voice (src/clawed_voice/neural.py) reads this unless CLAWED_VOICE_CONFIG names another file, such as the one setup writes; change a value here to change the voice. Paths starting with ~ are local and private (her audio, the song); none are in the repo.",
+ "kokoro": {
+  "bundle": "~/.local/share/clawed-voice/quarantine/kokoro",
+  "torch_dir": "~/.local/share/clawed-voice/quarantine/kokoro-torch",
+  "voice": "af_heart",
+  "_lengths": "src/clawed_voice/lengths.py edits are always on: Kokoro's pauses inside phrases out, secondary-stress vowels at least 100 ms, final stops after consonants 50 ms, [i] words 1.65x and 2 semitones up"
+ },
+ "knnvc": {
+  "her_ref": "~/.local/share/clawed-voice/knnvc-ref",
+  "_her_ref": "every .wav under it is her: 797 base-game and 114 DLC lines, 79.7 minutes; features cached there",
+  "blend": "blend_down",
+  "_blend": "blend_down: the song moved down 7 semitones first; blend: the song as sung",
+  "alpha": 0.5,
+  "share": 0.48,
+  "_share": "the share of frames blended with the song; 0.48 is the median share of the blend-down renders picked by ear"
+ },
+ "song": {
+  "vocal": "~/.local/share/clawed-voice/models/song/song16.wav",
+  "vocal_down": "~/.local/share/clawed-voice/models/song/song16_down7.wav",
+  "eq_curve": "~/.local/share/clawed-voice/models/song/match_curve.npy",
+  "_about": "Demucs's sung-only vocal of 'Am I?' at 16 kHz, a copy moved down 7 semitones by WORLD, and the song-matched EQ (tone.match_curve, leveled at 1-2.5 kHz, +4 dB cap from 3.5 to 7 kHz); the air band above 7 kHz from Kokoro is always added"
+ },
+ "glados_pass": {
+  "strength": 1.0,
+  "semitones": -2,
+  "_about": "src/clawed_voice/tune.py: pitch held on her A440 semitone notes by TD-PSOLA. Full strength and 2 semitones down (about 143 Hz median) were picked by ear"
+ }
+}

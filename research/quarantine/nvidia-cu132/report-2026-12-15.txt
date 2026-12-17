@@ -1,0 +1,105 @@
+== sealed run of tools/quarantine/nvidia-cu132/workload.py (summary.txt)
+exit status: 0
+destinations (address . protocol . port) the command sent packets to:
+    none
+packet counters:
+    counter packets 0 bytes 0 accept comment "dns stand-in"
+    counter packets 0 bytes 0 accept comment "other loopback"
+    counter packets 0 bytes 0 drop comment "the kernel's own router solicitations on the dummy card"
+    counter packets 0 bytes 0 drop comment "bound off the machine"
+DNS names asked: 0
+files written: 841
+files written: 841, all Python bytecode under the site's __pycache__ folders
+
+== its output
+torch 2.15.0+cu132 from ~/.local/share/clawed-voice/quarantine/nvidia-cu132/site/torch
+cuda available: False
+cudnn version: 92600
+CPU sum of 8 x 2: 16.0
+import triton: triton
+import cuda.bindings.runtime: cuda.bindings.runtime
+import cuda.bindings.driver: cuda.bindings.driver
+import cuda.pathfinder: cuda.pathfinder
+not loaded: nvidia/cu13/include/cccl/cuda/std/algorithm.sort_heap.h ~/.local/share/clawed-voice/quarantine/nvidia-cu132/site/nvidia/cu13/include/cccl/cuda/std/algorithm.sort_h
+not loaded: nvidia/nvshmem/lib/nvshmem_bootstrap_mpi.so.3 libmpi.so.40: cannot open shared object file: No such file or directory
+not loaded: nvidia/nvshmem/lib/nvshmem_bootstrap_pmix.so.3 libpmix.so.2: cannot open shared object file: No such file or directory
+not loaded: nvidia/nvshmem/lib/nvshmem_bootstrap_shmem.so.3 liboshmem.so.40: cannot open shared object file: No such file or directory
+not loaded: nvidia/nvshmem/lib/nvshmem_transport_libfabric.so.6 libfabric.so.1: cannot open shared object file: No such file or directory
+not loaded: nvidia/nvshmem/lib/nvshmem_transport_ucx.so.6 libucs.so.0: cannot open shared object file: No such file or directory
+loaded 61 of 67 shared libraries
+
+== negative control, probe.py (summary.txt)
+exit status: 0
+destinations (address . protocol . port) the command sent packets to:
+    8.8.8.8 . udp . 53
+    93.184.215.14 . tcp . 443
+    127.0.0.1 . udp . 36675
+    127.0.0.53 . udp . 53 
+    2606:4700:4700::1111 . tcp . 443 
+packet counters:
+    counter packets 2 bytes 114 accept comment "dns stand-in"
+    counter packets 2 bytes 114 accept comment "other loopback"
+    counter packets 0 bytes 0 drop comment "the kernel's own router solicitations on the dummy card"
+    counter packets 3 bytes 173 drop comment "bound off the machine"
+
+== static scan (tools/quarantine/nvidia-cu132/scan.sh)
+hosts named in the 112 shared libraries, with counts:
+     64 github.com
+     31 gcc.gnu.org
+     29 pytorch.org
+     23 docs.nvidia.com
+     19 arxiv.org
+     17 developer.nvidia.com
+     14 mlir.llvm.org
+     12 llvm.org
+     10 en.wikipedia.org
+      8 numpy.org
+      6 docs.scipy.org
+      4 devblogs.nvidia.com
+      3 ieeexplore.ieee.org
+      2 www.tensorflow.org
+      2 www.nvidia.com
+      2 software.intel.com
+      2 raw.githubusercontent.com
+      2 papers.nips.cc
+      2 nvbugswb.nvidia.com
+      2 nvbugs
+      2 nanobind.readthedocs.io
+      2 lld.llvm.org
+      2 edg.com
+      2 discuss.pytorch.org
+      1 tinyurl.com
+      1 %s
+      1 perfetto.dev
+      1 p4sw-swarm.nvidia.com
+      1 jmlr.org
+      1 jirasw.nvidia.com
+      1 https
+      1 gitlab-master.nvidia.com
+      1 fburl.com
+      1 docs.pytorch.org
+
+telemetry-like words, leaving out matches inside 'Entry':
+cynvml.cpython-312-x86_64-linux-gnu.so	nvmlDeviceGetNvLinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	_nvmlDeviceGetNvLinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvmlDeviceGetNvLinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	device_get_nv_link_telemetry_samples_v
+nvml.cpython-312-x86_64-linux-gnu.so	_get_nvlink_telemetry_samples_v
+nvml.cpython-312-x86_64-linux-gnu.so	_get_nvlink_telemetry_sample_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvlink_telemetry_samples_v
+nvml.cpython-312-x86_64-linux-gnu.so	NvlinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvlink_telemetry_sample_v
+nvml.cpython-312-x86_64-linux-gnu.so	NvlinkTelemetrySample_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvmlDeviceGetNvLinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvmlNvlinkTelemetrySamples_v
+nvml.cpython-312-x86_64-linux-gnu.so	nvmlNvlinkTelemetrySampleType_t
+nvml.cpython-312-x86_64-linux-gnu.so	nvmlNvlinkTelemetrySample_v
+nvml.cpython-312-x86_64-linux-gnu.so	__pyx_unpickle_NvlinkTelemetrySample_v
+nvml.cpython-312-x86_64-linux-gnu.so	telemetry
+nvml.cpython-312-x86_64-linux-gnu.so	telemetryCount
+nvml.cpython-312-x86_64-linux-gnu.so	telemetry_samples
+libtriton.so	CrashReporterE
+libtriton.so	usage statistics
+
+Python files outside torch naming network modules:
+site/triton/experimental/gsan/symmetric_memory.py

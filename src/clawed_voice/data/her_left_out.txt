@@ -1,0 +1,57 @@
+# GLaDOS lines from Portal 2 that the voice leaves out of its reference set (kNN-VC matches only
+# against the rest): file names only, as <pack>/<name>, one per line. 49 were flagged by an
+# automatic check (too short, laughs or effects, no caption, or far more audio than words) and 4
+# are laughs those flags missed (taunt_laugh01, 02, 05, 06). setup_voice.py reads this.
+portal2/anti_taunt01.wav
+portal2/botcoop_artifactone_hub04.wav
+portal2/botcoop_intro05.wav
+portal2/botcoop_intro07.wav
+portal2/coop_laugh01.wav
+portal2/coop_numbers11.wav
+portal2/coop_numbers12.wav
+portal2/coop_numbers13.wav
+portal2/coop_numbers14.wav
+portal2/coop_numbers15.wav
+portal2/coop_numbers18.wav
+portal2/coop_test_chamber_both17.wav
+portal2/coop_test_chamber_both18.wav
+portal2/coop_test_chamber_both20.wav
+portal2/coop_test_chamber_both21.wav
+portal2/coop_test_chamber_both22.wav
+portal2/coop_test_chamber_both37.wav
+portal2_dlc1/dlc1_leaderboard03.wav
+portal2_dlc1/dlc1_leaderboard24.wav
+portal2/gladosbattle_xfer03.wav
+portal2/gladosbattle_xfer08.wav
+portal2/jailbreak02.wav
+portal2/moonportalpush02.wav
+portal2/moonportalpush04.wav
+portal2/mp_credits11.wav
+portal2/mp_credits13.wav
+portal2/mp_credits14.wav
+portal2/mp_credits15.wav
+portal2/mp_credits17.wav
+portal2/mp_credits32.wav
+portal2/mp_credits35.wav
+portal2/mp_credits42.wav
+portal2/mp_credits72.wav
+portal2/mp_credits73.wav
+portal2/mp_credits82.wav
+portal2/mp_credits83.wav
+portal2/mp_credits93.wav
+portal2/sp_a2_core_drag_to_hell01.wav
+portal2/sp_a2_fizzler_intro05.wav
+portal2/sp_sabotage_glados_dropped01.wav
+portal2/sp_sabotage_glados_gibberish01.wav
+portal2/sp_sabotage_glados_gibberish03.wav
+portal2/sp_sabotage_glados_gibberish04.wav
+portal2/sp_sabotage_glados_gibberish05.wav
+portal2/sp_sabotage_glados_gibberish06.wav
+portal2/sp_sabotage_glados_gibberish07.wav
+portal2/taunt_big_wave02.wav
+portal2/taunt_laugh01.wav
+portal2/taunt_laugh02.wav
+portal2/taunt_laugh03.wav
+portal2/taunt_laugh05.wav
+portal2/taunt_laugh06.wav
+portal2/testchambermisc24.wav

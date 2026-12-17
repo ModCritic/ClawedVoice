@@ -1,0 +1,41 @@
+# voxd, the speech service. Installed by src/clawed_voice/service/install.py, which fills in
+# @PYTHON@ (the Kokoro bundle's Python) and @VOXD@ (voxd.py in this repository).
+[Unit]
+Description=Claude's local voice: voxd, the picked voice and dictation
+Requires=clawed-voice.socket
+After=clawed-voice.socket pipewire.service
+
+[Service]
+Type=simple
+ExecStart="@PYTHON@" -I -W ignore "@VOXD@"
+Environment=ORT_DISABLE_TELEMETRY=1
+# The voice's settings and paths (research/voice.json, or the voice.json setup writes).
+Environment="CLAWED_VOICE_CONFIG=@CONFIG@"
+# ROCm's event thread polls a CPU core nonstop without this.
+Environment=HSA_TOOLS_DISABLE_REGISTER=1
+# Copies to and from the GPU go through the runtime's own pinned buffers; HIP otherwise locks a
+# tensor's pageable pages for the GPU to read in place, and on 2026-12-03 that read faulted under
+# memory pressure and aborted voxd (neural.GPU_ENV).
+Environment=GPU_PINNED_MIN_XFER_SIZE=65536
+# Where the voice renders: cpu (voxd's default), gpu or auto; gpu since 2026-11-30, once its renders
+# sounded the same as the CPU's. A GPU needs the ROCm bundle (tools/quarantine/rocm-torch/) and
+# /dev/kfd; without them the voice falls back to the CPU and logs why.
+Environment=CLAWED_VOICE_DEVICE=gpu
+# No network: a namespace of its own with only loopback, and no socket family but Unix.
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+# The voice holds about 3.5 GB; past 8 GB the kernel ends voxd, not the desktop.
+MemoryHigh=6G
+MemoryMax=8G
+MemorySwapMax=0
+# No core file: voxd's was 898 MB compressed, systemd-coredump took 23 s writing it, and the next
+# voxd couldn't start until it was done. voxd prints every thread's Python stack on a crash instead.
+LimitCORE=0
+# voxd exits after 30 idle minutes and the socket starts it again; restart only on a crash.
+Restart=on-failure
+RestartSec=5
+# How voxd ended and what it was doing, for the next voxd to report: --after-exit reads the
+# SERVICE_RESULT, EXIT_CODE and EXIT_STATUS that systemd gives ExecStopPost. systemd --user can't
+# give ExecStopPost the private network namespace (it logs "proceeding without"), but
+# RestrictAddressFamilies still holds there: only Unix sockets (tested 2026-12-03).
+ExecStopPost="@PYTHON@" -I -W ignore "@VOXD@" --after-exit

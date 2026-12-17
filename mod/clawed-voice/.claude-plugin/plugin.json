@@ -1,0 +1,10 @@
+{
+  "name": "clawed-voice",
+  "version": "0.1.0",
+  "description": "Local voice for Claude: a talk button and a voice-pane button in the prompt footer, a band above the prompt while Claude speaks or you dictate, and a Voice pane with the voice's settings. Talks to voxd over its Unix socket.",
+  "author": {
+    "name": "ModCritic"
+  },
+  "types": "./types/index.d.ts",
+  "license": "0BSD"
+}

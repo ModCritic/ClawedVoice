@@ -1,0 +1,105 @@
+netwatch 2026-11-27 23:25: fedora-45, command: sh run_workload.sh workload.py
+1432773 packets captured in all; the capture's clock was +21599.387 s from the host's (3 markers, spread 0.007 s)
+packets the firewall logged as netprobe's, on every boot: 0
+
+boot 1, idle for 180 s before the runs, the VM sent:
+    115775 x tcp 129.21.171.72:80
+    16106 x tcp 134.195.207.11:443
+     3618 x tcp 18.161.156.44:443
+     2222 x tcp 38.145.32.20:443
+      754 x tcp 128.112.136.56:443
+      128 x tcp 13.225.61.59:80
+       52 x tcp 35.90.167.38:443
+       38 x tcp 10.0.2.3:53
+       18 x tcp 152.2.23.103:443
+       18 x tcp 204.110.191.235:443
+       12 x tcp 134.195.207.11:80
+       12 x tcp 204.110.191.235:80
+        6 x tcp 140.211.166.134:443
+        4 x tcp 23.144.216.11:443
+        3 x udp 172.233.157.223:123
+        3 x udp 192.231.84.116:123
+        3 x udp 216.229.0.50:123
+        3 x udp 66.80.7.133:123
+        2 x tcp 23.144.216.11:80
+        1 x tcp 209.222.200.200:80
+boot 2, idle for 180 s before the runs, the VM sent:
+       15 x tcp 10.0.2.3:53
+        3 x udp 172.234.25.10:123
+        3 x udp 134.195.187.254:123
+        3 x udp 47.89.241.172:123
+        3 x udp 23.155.72.147:123
+        1 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot 3, idle for 180 s before the runs, the VM sent:
+       11 x tcp 10.0.2.3:53
+        3 x udp 216.82.35.115:123
+        3 x udp 129.250.35.251:123
+        3 x udp 23.186.168.124:123
+        3 x udp 142.202.190.19:123
+        1 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+
+boot1-run1: exit 0, 822.6 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+    13985 x tcp 129.21.171.72:80
+       40 x tcp 10.0.2.3:53
+       13 x udp 192.231.84.116:123
+       13 x udp 172.233.157.223:123
+       12 x udp 216.229.0.50:123
+       12 x udp 66.80.7.133:123
+        5 x tcp 44.205.255.164:80
+        5 x tcp 38.145.32.48:80
+        5 x tcp 67.219.144.68:80
+        2 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot1-run2: exit 0, 811.2 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       30 x tcp 10.0.2.3:53
+       12 x udp 172.233.157.223:123
+        5 x udp 216.229.0.50:123
+        5 x udp 66.80.7.133:123
+        5 x udp 192.231.84.116:123
+        5 x tcp 38.145.32.21:80
+        5 x tcp 152.2.23.103:80
+        5 x tcp 140.211.169.196:80
+        3 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot2-run1: exit 0, 816.8 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       42 x tcp 10.0.2.3:53
+       13 x udp 134.195.187.254:123
+       12 x udp 172.234.25.10:123
+       12 x udp 47.89.241.172:123
+       12 x udp 23.155.72.147:123
+        5 x tcp 152.2.23.103:80
+        5 x tcp 44.205.255.164:80
+        5 x tcp 54.205.131.252:80
+        1 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot2-run2: exit 0, 810.6 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       30 x tcp 10.0.2.3:53
+        6 x udp 134.195.187.254:123
+        5 x udp 172.234.25.10:123
+        5 x udp 47.89.241.172:123
+        5 x udp 23.155.72.147:123
+        5 x tcp 38.145.32.21:80
+        5 x tcp 67.219.144.68:80
+        5 x tcp 152.2.23.103:80
+        2 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot3-run1: exit 0, 817.9 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       56 x tcp 10.0.2.3:53
+       13 x udp 142.202.190.19:123
+       12 x udp 216.82.35.115:123
+       12 x udp 23.186.168.124:123
+       12 x udp 129.250.35.251:123
+       10 x tcp 38.145.32.47:80
+        5 x tcp 38.145.32.20:80
+        3 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot3-run2: exit 0, 811.8 s, network calls by the command: 8 (0 naming an internet address family, 0 a local one, 8 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       42 x tcp 10.0.2.3:53
+       10 x tcp 152.2.23.104:80
+        9 x udp 142.202.190.19:123
+        5 x udp 216.82.35.115:123
+        5 x udp 129.250.35.251:123
+        5 x udp 23.186.168.124:123
+        5 x tcp 38.145.32.20:80
+        1 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001

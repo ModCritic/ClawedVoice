@@ -1,0 +1,13 @@
+# voxd's socket: systemd listens, and starts clawed-voice.service on the first connection.
+# Installed by src/clawed_voice/service/install.py.
+[Unit]
+Description=Claude's local voice: voxd's socket
+
+[Socket]
+ListenStream=%t/clawed-voice/voxd.sock
+SocketMode=0600
+DirectoryMode=0700
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

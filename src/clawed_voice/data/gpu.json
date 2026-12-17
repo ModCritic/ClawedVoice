@@ -1,0 +1,303 @@
+{
+ "_about": "The GPU builds of torch that setup's gpu stage installs into <root>/gpu-site, beside the voice's Python: each file's URL, SHA-256 and size, from PyPI, PyTorch's index and AMD's. Entries with a null sha256 are pinned by size only (AMD publishes no hashes).",
+ "nvidia": {
+  "build": "torch 2.15.0+cu132 (CUDA 13.2)",
+  "files": [
+   {
+    "file": "cuda_bindings-13.5.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/84/66/e9c8ab43f7ebeeb0dadf575f76d3a277b7b52157c88c0e1e74a0d9a61611/cuda_bindings-13.5.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "fb2dc7ec757658eaa49cabb6cc940fef6c52e896dfd1c26e13f34f389240e31b",
+    "size": 8371525
+   },
+   {
+    "file": "cuda_pathfinder-1.10.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/37/83/ee013fa8db80c6980d0775b3a27f82c29b3fa552da1b1f0a85fc9babaf56/cuda_pathfinder-1.10.0-py3-none-any.whl",
+    "sha256": "5eaf5aa3b8c921c4e4434b5e2118409fc3251b0198cd5fa42a6e24bbfac448c3",
+    "size": 64423
+   },
+   {
+    "file": "cuda_toolkit-13.2.2-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3d/62/854e4a141f5e87e5425513bad2a742a6260acfe06ef148001b5362148f31/cuda_toolkit-13.2.2-py2.py3-none-any.whl",
+    "sha256": "d12edc1aad1356236a2ee10c0d794b1aff5d3e79bfeca54867c3bb8e5afd87b0",
+    "size": 2607
+   },
+   {
+    "file": "nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/e1/97/d483a41da34df5c88727c57319576967f6d7befba5028d70928d2999635e/nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl",
+    "sha256": "a5917cb642cfb07f4a0231ee16aec7e2e0357d8cb8b1b78a0c9c68dba3e6afc7",
+    "size": 404870805
+   },
+   {
+    "file": "nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/a7/7e/4aa67cca14e0558b5a151a692f5ffe609930cdfc20d16c7a584de68424d4/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "d5230098fa2df5021e1a00c0c4eee41797671a91119d31e892463e5ccf3ee326",
+    "size": 4113651
+   },
+   {
+    "file": "nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/b4/76/a10d9fb5d9a0e46d5f95e5520bd1b2d8ad22a9c0a09d2f8c20c5ee842a96/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl",
+    "sha256": "8fa29f15dd8336181f961764d9d95236fc6b931dd0c8fcf8cd70aab0c310b586",
+    "size": 11988600
+   },
+   {
+    "file": "nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/1e/39/c58835ec8392a91b8d7bad83760eafc3085f64788b722ec2b44a27b3ca3e/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "sha256": "8111c5130e967b78222ea2124145f8efe9ce201b752b2579a2513100a53be1c5",
+    "size": 47018468
+   },
+   {
+    "file": "nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/70/c6/8f8c5e893d183082ea78f973aebc7ebc845ee219d68bddac73b0f62490fe/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "3498247680dfddce31bad102af7e3e26fc795342a3cac64722bb0fa95e7f60f0",
+    "size": 2323576
+   },
+   {
+    "file": "nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/ac/1b/ea72dd62f26ce3e0a7870b85148b75a5987507629b712deebeb87f7cce9a/nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl",
+    "sha256": "9c976d539786698c71d6bcdbe2053b7485fae062ff7e1215d2f2ff67b1a2149a",
+    "size": 519150073
+   },
+   {
+    "file": "nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/41/28/868ed0c6ade5e6a75b25166b3cf191f4a2ff58ad618c1e40befb776c97c5/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "34da27fadf3979b0b042c43823f0530be8408b86df31ee0108e1ca0b621d4ef6",
+    "size": 218258101
+   },
+   {
+    "file": "nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/23/c5/661a73a9042fc5f81cdd5fe6e89f4170b3b33f7962e709987e2b5e5f1381/nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl",
+    "sha256": "87feaf8c3ad20d3d03a01933181801ff6892bace5c8f0b1e4b48f319d3e62d36",
+    "size": 1387670
+   },
+   {
+    "file": "nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/e4/a4/90f7ade9992190788658c3c285f196fdb9bcc3a5bb93a325c245121d22fd/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl",
+    "sha256": "fab5778f6769947389a1a6abc07e635576825a08c0ffc68c3ae7f1392c794b42",
+    "size": 227913465
+   },
+   {
+    "file": "nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/bc/46/3a9700cc13f30c9279af9a862363535c814fa27597199b21fd93cad66237/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "25907c75e4db1581685f06f61cc6cdecc04611765516a52373e0a18ebd69fa00",
+    "size": 150999307
+   },
+   {
+    "file": "nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/34/7d/2661f2fb3ac4302f3a246f5fc030213ac60c1fe0bce84f9783dbd831dbb7/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl",
+    "sha256": "786ce87568c303fadb5afcc7102d454cd3040d75f6f8626f5db460d1871f4dd0",
+    "size": 170148586
+   },
+   {
+    "file": "nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/3f/34/c500f90c7ae641b8e0f98965b36b8a7ac79cc8b296e8d251fe3eb592ee54/nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl",
+    "sha256": "cefa7fdb9710efd0f39c5f1be1d61ff6fc9a996c451265bd7fbdcf9455ed4b50",
+    "size": 215965170
+   },
+   {
+    "file": "nvidia_nvjitlink-13.5.79-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/b6/09/fe593f429d7ebd80c48f62c2f15b8d73020dff8323e7894aa6daec09653a/nvidia_nvjitlink-13.5.79-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "sha256": "a5921ccc7a3b110952e60bfac6b4886d296f526d51c07beeef7e51113651dcf0",
+    "size": 47296552
+   },
+   {
+    "file": "nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/4f/4a/037dfbbafc96ad1828ef62326f27970cae2c0eb271cf5b8e6922f32a7427/nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "b9a4f843c62b5dded8ad33fd6d220e007dcd39f06cee549292f5ba14ce4c235c",
+    "size": 135397797
+   },
+   {
+    "file": "nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/49/ee/16bde09927e7ffacd50b117cd7d1dc764d145f03249fc41fdf6dfba3301f/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "968ce72baee2a01791c7d3254000eac81f24677b0b91c62d21b449a1f309c245",
+    "size": 153463
+   },
+   {
+    "file": "torch-2.15.0+cu132-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "url": "https://download-r2.pytorch.org/whl/cu132/torch-2.15.0%2Bcu132-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "sha256": "84936484ed0a2e55fc89f29c7e580be2eff4fb4c9c2c46c88849cf8062281f96",
+    "size": 539174602
+   },
+   {
+    "file": "triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/3f/c9/af85b25e0d98bd921a7646ad1db1c8746250ee04b8f1595982d29b6283cf/triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "5e52ab4e2f1d64f0ac494c9aa723697b793f81a91c4cae4c36608ca0bc4267bf",
+    "size": 285674620
+   }
+  ]
+ },
+ "amd": {
+  "build": "torch 2.15.0+rocm7.14, ROCm 7.14.1",
+  "files": [
+   {
+    "file": "torch-2.15.0+rocm7.14-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "url": "https://download-r2.pytorch.org/whl/rocm7.14/torch-2.15.0%2Brocm7.14-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "sha256": "d02cdcaa6b4abd061b3a922dc2962d2adbd81b24df19555f9bc443a59876bfe5",
+    "size": 1732070547
+   },
+   {
+    "file": "rocm_sdk_core-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_core-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": "da1f9c960a55a64c3134004ba1346d2424090cc3e2336ccfec94e9f62169cf85",
+    "size": 414575399
+   },
+   {
+    "file": "rocm_sdk_libraries-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_libraries-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": "dfe9ed137a53d4725b2e280662f3a240fe961dce4f3ad0b977e44a74b5ba6f68",
+    "size": 142984638
+   }
+  ],
+  "device": {
+   "gfx1010": {
+    "file": "rocm_sdk_device_gfx1010-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1010-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 63551325
+   },
+   "gfx1011": {
+    "file": "rocm_sdk_device_gfx1011-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1011-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 63208668
+   },
+   "gfx1012": {
+    "file": "rocm_sdk_device_gfx1012-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1012-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 63209044
+   },
+   "gfx1030": {
+    "file": "rocm_sdk_device_gfx1030-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1030-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": "def360fc3f5e87ffc709f90556ca518ce16e0bb216ea9b1b02dda8548b0c5fef",
+    "size": 480723285
+   },
+   "gfx1031": {
+    "file": "rocm_sdk_device_gfx1031-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1031-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68138345
+   },
+   "gfx1032": {
+    "file": "rocm_sdk_device_gfx1032-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1032-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68131099
+   },
+   "gfx1033": {
+    "file": "rocm_sdk_device_gfx1033-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1033-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68130161
+   },
+   "gfx1034": {
+    "file": "rocm_sdk_device_gfx1034-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1034-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68136356
+   },
+   "gfx1035": {
+    "file": "rocm_sdk_device_gfx1035-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1035-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68132045
+   },
+   "gfx1036": {
+    "file": "rocm_sdk_device_gfx1036-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1036-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 68135931
+   },
+   "gfx1100": {
+    "file": "rocm_sdk_device_gfx1100-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1100-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 214930372
+   },
+   "gfx1101": {
+    "file": "rocm_sdk_device_gfx1101-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1101-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 211787188
+   },
+   "gfx1102": {
+    "file": "rocm_sdk_device_gfx1102-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1102-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 209703576
+   },
+   "gfx1103": {
+    "file": "rocm_sdk_device_gfx1103-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1103-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 55050918
+   },
+   "gfx1150": {
+    "file": "rocm_sdk_device_gfx1150-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1150-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 148348956
+   },
+   "gfx1151": {
+    "file": "rocm_sdk_device_gfx1151-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1151-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 172685610
+   },
+   "gfx1152": {
+    "file": "rocm_sdk_device_gfx1152-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1152-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 148177904
+   },
+   "gfx1153": {
+    "file": "rocm_sdk_device_gfx1153-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1153-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 148331779
+   },
+   "gfx1200": {
+    "file": "rocm_sdk_device_gfx1200-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1200-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 402415730
+   },
+   "gfx1201": {
+    "file": "rocm_sdk_device_gfx1201-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1201-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 337889775
+   },
+   "gfx1250": {
+    "file": "rocm_sdk_device_gfx1250-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx1250-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 78736000
+   },
+   "gfx908": {
+    "file": "rocm_sdk_device_gfx908-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx908-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 304548081
+   },
+   "gfx90a": {
+    "file": "rocm_sdk_device_gfx90a-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx90a-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 472607699
+   },
+   "gfx942": {
+    "file": "rocm_sdk_device_gfx942-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx942-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 1601733459
+   },
+   "gfx950": {
+    "file": "rocm_sdk_device_gfx950-7.14.1-py3-none-linux_x86_64.whl",
+    "url": "https://repo.amd.com/rocm/whl-multi-arch/rocm_sdk_device_gfx950-7.14.1-py3-none-linux_x86_64.whl",
+    "sha256": null,
+    "size": 681487282
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+# Pronunciations that go ahead of CMUdict's own, in CMUdict's format. For words CMUdict has but
+# reduces in a way that sounds off for Claude. Started 2026-11-28.
+GITHUB  G IH1 T HH AH2 B
+# One pronunciation whatever the sentence (2026-12-03): "lead" the verb and the leader, never the
+# metal CMUdict lists first; "invalid" the adjective; "recreate" re-create, not the "rec-" of
+# recreation; verbs CMUdict lists with an "-it" ending first ("simulate" as SIM-yuh-lit) or only
+# ("inaugurates"); "insubordinate", an adjective CMUdict lists with the verb's "-ayt" first.
+LEAD  L IY1 D
+INVALID  IH2 N V AE1 L AH0 D
+RECREATE  R IY0 K R IY0 EY1 T
+RECREATED  R IY0 K R IY0 EY1 T IH0 D
+RECREATES  R IY0 K R IY0 EY1 T S
+RECREATING  R IY0 K R IY0 EY1 T IH0 NG
+SIMULATE  S IH1 M Y AH0 L EY2 T
+RADIATE  R EY1 D IY0 EY2 T
+REMEDIATE  R IY0 M IY1 D IY0 EY2 T
+REVERBERATE  R IH0 V ER1 B ER0 EY2 T
+CAPITULATE  K AH0 P IH1 CH AH0 L EY2 T
+INAUGURATE  IH0 N AO1 G Y ER0 EY2 T
+INAUGURATES  IH0 N AO1 G Y ER0 EY2 T S
+NOMINATE  N AA1 M AH0 N EY2 T
+NOMINATES  N AA1 M AH0 N EY2 T S
+INSUBORDINATE  IH2 N S AH0 B AO1 R D AH0 N AH0 T

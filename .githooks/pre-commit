@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuse a commit that would add audio, game files, model files or text copied from the
+# private corpus. See tools/leak_check.py.
+exec python3 "$(git rev-parse --show-toplevel)/tools/leak_check.py" --staged

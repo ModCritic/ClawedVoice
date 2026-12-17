@@ -1,0 +1,39 @@
+netwatch 2026-11-27 02:02: fedora-45, command: sh run_workload.sh probe_telemetry.sh
+111405 packets captured in all; the capture's clock was +21600.421 s from the host's (1 markers, spread 0.000 s)
+packets the firewall logged as netprobe's, on every boot: 29
+
+boot 1, idle for 60 s before the runs, the VM sent:
+     3593 x tcp 18.161.156.59:443
+     1981 x tcp 38.145.32.20:443
+       26 x tcp 35.90.167.38:443
+       19 x tcp 10.0.2.3:53
+        1 x udp 66.118.230.14:123
+        1 x udp 137.190.2.4:123
+        1 x udp 170.187.142.180:123
+        1 x udp 23.186.168.125:123
+
+boot1-run1: exit 0, 144.2 s, network calls by the command: 79 (6 naming an internet address family, 6 a local one, 67 neither), packets sent as netprobe: 15
+  while it ran, the whole VM sent:
+       16 x tcp 4.150.223.107:443
+       14 x tcp 10.0.2.3:53
+        2 x udp 66.118.230.14:123
+        2 x udp 137.190.2.4:123
+        2 x udp 170.187.142.180:123
+        2 x udp 23.186.168.125:123
+boot1-run2: exit 0, 142.7 s, network calls by the command: 22 (0 naming an internet address family, 0 a local one, 22 neither), packets sent as netprobe: 0
+  while it ran, the whole VM sent:
+       14 x tcp 10.0.2.3:53
+        5 x tcp 38.145.32.47:80
+        3 x udp 66.118.230.14:123
+        3 x udp 23.186.168.125:123
+        3 x udp 137.190.2.4:123
+        3 x udp 170.187.142.180:123
+        1 x protocol 58 to ff02:0000:0000:0000:0000:0000:0000:0001
+boot1-run3: exit 0, 140.6 s, network calls by the command: 70 (6 naming an internet address family, 5 a local one, 59 neither), packets sent as netprobe: 14
+  while it ran, the whole VM sent:
+       15 x tcp 10.0.2.3:53
+       15 x tcp 52.182.143.212:443
+        2 x udp 66.118.230.14:123
+        2 x udp 23.186.168.125:123
+        2 x udp 170.187.142.180:123
+        2 x udp 137.190.2.4:123
