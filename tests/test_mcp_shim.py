@@ -140,6 +140,15 @@ def test_tools_list(shim):
     assert not teaches(tools["stop"]["description"])
 
 
+def test_only_speak_is_always_loaded(shim):
+    tools = {t["name"]: t for t in shim.call("tools/list")["result"]["tools"]}
+    always = {n for n, t in tools.items() if t.get("_meta", {}).get("anthropic/alwaysLoad") is True}
+    assert always == {"speak"}
+    # Claude Code cuts the description of a tool it loads upfront at 4,096 characters (its MCP docs,
+    # 2026-12-22)
+    assert len(tools["speak"]["description"]) < 4096
+
+
 def test_speak_queues_and_returns_at_once(voxd, shim):
     voxd.gate.clear()      # nothing is ever spoken: the call must not wait for it
     r = shim.tool("speak", {"text": "Tests pass. [p1] All [i]sixteen[/i] of them."})

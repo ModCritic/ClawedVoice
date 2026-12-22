@@ -5,25 +5,41 @@ Run by voxd under the quarantined Parakeet bundle's own Python, never directly:
 
 Reads {"id": n, "path": "<16 kHz mono 16-bit WAV>"} lines on stdin and answers {"id": n, "text": "..."}
 (or {"id": n, "error": "..."}) on stdout, flushed per line; prints {"ready": true} once the model has
-loaded. Audio longer than 28 s goes through in 28 s pieces, the way the model ran in its quarantine
-(a VM with network capture that each model runs in first). Exits when stdin closes.
+loaded. Audio longer than 28 s goes through in pieces of at most 28 s, the way the model ran in its
+quarantine (a VM with network capture that each model runs in first), each cut in the quietest part of
+its last 10 s so no word is split. Exits when stdin closes.
 """
 import json
 import os
 import sys
 import wave
 
-bundle = sys.argv[1]
-sys.path.insert(0, os.path.join(bundle, "site"))
-os.environ.setdefault("ORT_DISABLE_TELEMETRY", "1")   # its onnxruntime has no telemetry built in; harmless
+if __name__ == "__main__":
+    bundle = sys.argv[1]
+    sys.path.insert(0, os.path.join(bundle, "site"))
+    os.environ.setdefault("ORT_DISABLE_TELEMETRY", "1")   # its onnxruntime has no telemetry built in; harmless
 import numpy as np  # noqa: E402
-import sherpa_onnx  # noqa: E402
 
 SR = 16000
 PIECE = 28 * SR
+SEARCH = 10 * SR       # how far back from a full piece's end to look for a pause
+QUIET = 3 * SR // 10   # a cut goes in the middle of the quietest 300 ms
+
+
+def pieces(x):
+    """(start, end) of each piece of x, none longer than PIECE."""
+    out, start = [], 0
+    while len(x) - start > PIECE:
+        a = start + PIECE - SEARCH
+        power = np.concatenate([[0.0], np.cumsum(x[a:start + PIECE].astype(np.float64) ** 2)])
+        end = a + int((power[QUIET:] - power[:-QUIET]).argmin()) + QUIET // 2
+        out.append((start, end))
+        start = end
+    return out + [(start, len(x))]
 
 
 def main():
+    import sherpa_onnx
     m = os.path.join(bundle, "model")
     rec = sherpa_onnx.OfflineRecognizer.from_transducer(
         encoder=os.path.join(m, "encoder.int8.onnx"), decoder=os.path.join(m, "decoder.int8.onnx"),
@@ -36,8 +52,8 @@ def main():
             with wave.open(req["path"]) as w:
                 x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768
             texts = []
-            for i in range(0, max(len(x), 1), PIECE):
-                piece = x[i:i + PIECE]
+            for a, b in pieces(x):
+                piece = x[a:b]
                 if len(piece) < SR // 10:
                     continue
                 s = rec.create_stream()

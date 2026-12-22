@@ -533,8 +533,10 @@ def test_pause_holds_the_sentence_mid_word_and_resume_goes_on(svc, monkeypatch):
     svc.client.call("POST", "/pause", {})
     assert svc.client.call("POST", "/stop", {})[1] == {"stopped": True}
     assert wait_for(lambda: svc.client.call("GET", "/status")[1]["state"] == "idle", 2)
+    holds = lambda: [e["type"] for e in events if e["type"] in ("paused", "resumed")]
+    wait_for(lambda: len(holds()) >= 3)                 # the events come on a connection of their own
     close()
-    assert [e["type"] for e in events if e["type"] in ("paused", "resumed")] == ["paused", "resumed", "paused"]
+    assert holds() == ["paused", "resumed", "paused"]
     assert svc.client.call("POST", "/resume", {})[1] == {"resumed": False}
 
 

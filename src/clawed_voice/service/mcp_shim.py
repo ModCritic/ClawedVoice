@@ -66,6 +66,8 @@ TOOLS = [
             "required": ["text"],
             "additionalProperties": False,
         },
+        # Claude Code puts this tool in every session's prompt instead of behind tool search
+        "_meta": {"anthropic/alwaysLoad": True},
     },
     {
         "name": "stop",
